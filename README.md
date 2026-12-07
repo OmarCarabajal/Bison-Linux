@@ -53,7 +53,7 @@ Para instalar un visor de imágenes:
 - sudo pacman -S ristretto
 
 Configuración de zona horaria:
-- sudo timedatectl set-timezone Contoinente/País/Ciudad
+- sudo timedatectl set-timezone Continente/País/Ciudad
 - sudo timedatectl set-ntp true
 - sudo hwclock --systohc
 
