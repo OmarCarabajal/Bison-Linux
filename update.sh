@@ -2,7 +2,7 @@
 # Archivo: update.sh
 # Autor: Omar Carabajal
 # Fecha: 8/11/2026
-# Actuializa el host para el build
+# Actualiza el host para el build
 
 # Este programa es software libre: puedes redistribuirlo y/o modificarlo 
 # bajo los términos de la Licencia Pública General GNU (GPL) versión 3, 
